@@ -1,0 +1,8 @@
+{
+  "name": "Barbecho Alfa",
+  "description": "Barbearia premium em Unaí - MG. Cortes clássicos e modernos, barba com navalha, ambiente sofisticado e atendimento personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
