@@ -48,7 +48,7 @@ export const BARBERSHOP_INFO = {
   },
   phoneDisplay: '(38) 99852-4420',
   phoneHref: 'tel:+5538998524420',
-  whatsappBaseUrl: 'https://wa.me/5538998544220',
+  whatsappBaseUrl: 'https://wa.me/5538998524420',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Rua+Francisco+Rodrigues+da+Silva,+244,+Nossa+Senhora+do+Carmo,+Una%C3%AD+-+MG,+38610-200',
   googleMapsEmbedUrl:
